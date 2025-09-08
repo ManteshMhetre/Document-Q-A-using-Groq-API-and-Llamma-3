@@ -18,14 +18,16 @@ This app provides a simple interface for querying uploaded research papers.
 
 ### How to Run
 
-````bash
+```bash
 streamlit run Doc_QndA_v1.py
+```
 
 ## 2. **Doc_QndA_Chat_History.py** – Conversational RAG with Memory
 
 This app extends the first version with chat history awareness and multiple PDF uploads.
 
 ### Features
+
 - Upload multiple PDFs directly in the app.
 
 - Splits documents into chunks and creates embeddings using HuggingFace (all-MiniLM-L6-v2).
@@ -41,6 +43,7 @@ This app extends the first version with chat history awareness and multiple PDF 
 - Displays ongoing chat history within the app.
 
 ### How to Run
+
 ```bash
 streamlit run Doc_QndA_Chat_History.py
-````
+```
